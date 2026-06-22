@@ -1,0 +1,46 @@
+{
+  "group_mode": "year",
+  "fold_scores": [
+    0.8388868250358509,
+    0.7775369348059061,
+    0.8757812956952962,
+    0.8606108166152835
+  ],
+  "fold_descriptions": [
+    {
+      "fold": 1,
+      "label": "holdout Year 2022",
+      "auc": 0.8388868250358509
+    },
+    {
+      "fold": 2,
+      "label": "holdout Year 2023",
+      "auc": 0.7775369348059061
+    },
+    {
+      "fold": 3,
+      "label": "holdout Year 2024",
+      "auc": 0.8757812956952962
+    },
+    {
+      "fold": 4,
+      "label": "holdout Year 2025",
+      "auc": 0.8606108166152835
+    }
+  ],
+  "mean_fold_auc": 0.8382039680380842,
+  "std_fold_auc": 0.037400125774830636,
+  "overall_oof_auc": 0.8856596007420403,
+  "evaluated_rows": 439140,
+  "elapsed_seconds": 1321.37,
+  "iterations": 600,
+  "feature_set": "extended",
+  "catboost_overrides": {
+    "learning_rate": 0.06,
+    "depth": 9,
+    "l2_leaf_reg": 10,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  }
+}

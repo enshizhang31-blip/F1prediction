@@ -1,0 +1,24 @@
+{
+  "run_name": "seed_42",
+  "fold_scores": [
+    0.9510999864155194,
+    0.9505043922349912,
+    0.950725802920016
+  ],
+  "mean_fold_auc": 0.9507767271901755,
+  "std_fold_auc": 0.00024580218054123316,
+  "overall_oof_auc": 0.9507740464192012,
+  "elapsed_seconds": 3759.16,
+  "folds": 3,
+  "iterations": 1800,
+  "feature_set": "extended",
+  "cv_seed": 42,
+  "catboost_overrides": {
+    "learning_rate": 0.06,
+    "depth": 9,
+    "l2_leaf_reg": 10,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  }
+}

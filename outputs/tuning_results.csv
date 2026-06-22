@@ -1,0 +1,2 @@
+run_name,fold_scores,mean_fold_auc,std_fold_auc,overall_oof_auc,elapsed_seconds,folds,iterations,feature_set,learning_rate,depth,l2_leaf_reg,random_strength,rsm,border_count
+tune_01,"[0.7580795486032393, 0.8147375]",0.7864085243016197,0.028328975698380332,0.7180001129241717,1.78,2,5,sequence_te,0.06,9,10,0.4,0.95,254

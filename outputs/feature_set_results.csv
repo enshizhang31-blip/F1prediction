@@ -1,0 +1,4 @@
+run_name,mean_fold_auc,std_fold_auc,overall_oof_auc,elapsed_seconds,folds,iterations,feature_set,learning_rate,depth,l2_leaf_reg,random_strength,rsm,border_count
+features_extended,0.9436746677056219,0.0005313866685052657,0.9436632104499971,285.26,3,350,extended,0.06,9,10,0.4,0.95,254
+features_sequence,0.9420302369706213,0.0004308194353328096,0.9420096567297842,344.57,3,350,sequence,0.06,9,10,0.4,0.95,254
+features_sequence_te,0.8060709495517037,0.012682757646000355,0.797028799086271,242.13,3,350,sequence_te,0.06,9,10,0.4,0.95,254

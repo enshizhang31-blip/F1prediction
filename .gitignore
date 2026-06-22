@@ -1,12 +1,3 @@
-# Local data and Kaggle artifacts
-data/
-outputs/
-*.zip
-*.cbm
-*.docx
-*.doc
-*.pdf
-
 # Local workspaces and caches
 .agents/
 .cache/

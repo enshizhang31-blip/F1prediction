@@ -1,0 +1,40 @@
+{
+  "group_mode": "driver",
+  "fold_scores": [
+    0.9478981920276278,
+    0.9494546758700124,
+    0.9483387600544768
+  ],
+  "fold_descriptions": [
+    {
+      "fold": 1,
+      "label": "Driver GroupKFold fold 1",
+      "auc": 0.9478981920276278
+    },
+    {
+      "fold": 2,
+      "label": "Driver GroupKFold fold 2",
+      "auc": 0.9494546758700124
+    },
+    {
+      "fold": 3,
+      "label": "Driver GroupKFold fold 3",
+      "auc": 0.9483387600544768
+    }
+  ],
+  "mean_fold_auc": 0.948563875984039,
+  "std_fold_auc": 0.0006550665992645715,
+  "overall_oof_auc": 0.9485394990115489,
+  "evaluated_rows": 439140,
+  "elapsed_seconds": 1346.05,
+  "iterations": 600,
+  "feature_set": "extended",
+  "catboost_overrides": {
+    "learning_rate": 0.06,
+    "depth": 9,
+    "l2_leaf_reg": 10,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  }
+}

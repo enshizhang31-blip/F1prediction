@@ -1,0 +1,48 @@
+{
+  "best": {
+    "run_name": "tune_01",
+    "fold_scores": [
+      0.7580795486032393,
+      0.8147375
+    ],
+    "mean_fold_auc": 0.7864085243016197,
+    "std_fold_auc": 0.028328975698380332,
+    "overall_oof_auc": 0.7180001129241717,
+    "elapsed_seconds": 1.78,
+    "folds": 2,
+    "iterations": 5,
+    "feature_set": "sequence_te",
+    "catboost_overrides": {
+      "learning_rate": 0.06,
+      "depth": 9,
+      "l2_leaf_reg": 10,
+      "random_strength": 0.4,
+      "rsm": 0.95,
+      "border_count": 254
+    }
+  },
+  "results": [
+    {
+      "run_name": "tune_01",
+      "fold_scores": [
+        0.7580795486032393,
+        0.8147375
+      ],
+      "mean_fold_auc": 0.7864085243016197,
+      "std_fold_auc": 0.028328975698380332,
+      "overall_oof_auc": 0.7180001129241717,
+      "elapsed_seconds": 1.78,
+      "folds": 2,
+      "iterations": 5,
+      "feature_set": "sequence_te",
+      "catboost_overrides": {
+        "learning_rate": 0.06,
+        "depth": 9,
+        "l2_leaf_reg": 10,
+        "random_strength": 0.4,
+        "rsm": 0.95,
+        "border_count": 254
+      }
+    }
+  ]
+}

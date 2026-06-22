@@ -1,0 +1,8 @@
+{
+  "train_rows": 439140,
+  "train_columns": 16,
+  "positive_count": 87381,
+  "positive_rate": 0.19898210137996994,
+  "missing_values": 0,
+  "duplicate_rows": 0
+}

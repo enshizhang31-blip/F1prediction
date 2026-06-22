@@ -1,0 +1,26 @@
+{
+  "model": "lightgbm_sample",
+  "fold_scores": [
+    0.9301644440336211,
+    0.9299029949181683,
+    0.9293300606263879
+  ],
+  "mean_fold_auc": 0.9297991665260591,
+  "overall_oof_auc": 0.9297939779510043,
+  "elapsed_seconds": 42.58,
+  "params": {
+    "n_estimators": 1200,
+    "learning_rate": 0.035,
+    "num_leaves": 96,
+    "max_depth": -1,
+    "min_child_samples": 40,
+    "subsample": 0.85,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.05,
+    "reg_lambda": 5.0,
+    "objective": "binary",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbosity": -1
+  }
+}

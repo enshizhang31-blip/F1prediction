@@ -1,0 +1,20 @@
+{
+  "run_name": "full_seed_42",
+  "elapsed_seconds": 733.85,
+  "iterations": 1800,
+  "feature_set": "extended",
+  "seed": 42,
+  "catboost_overrides": {
+    "learning_rate": 0.06,
+    "depth": 9,
+    "l2_leaf_reg": 10,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  },
+  "train_rows": 439140,
+  "test_rows": 188165,
+  "prediction_min": 7.833004137516861e-05,
+  "prediction_max": 0.9975893077660685,
+  "prediction_mean": 0.1980492869225681
+}

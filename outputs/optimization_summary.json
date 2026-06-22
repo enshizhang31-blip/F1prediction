@@ -1,0 +1,56 @@
+{
+  "adopted_solution": {
+    "model": "CatBoostClassifier seed ensemble",
+    "feature_set": "extended",
+    "iterations": 1800,
+    "early_stopping_rounds": 120,
+    "seeds": [
+      42,
+      2024,
+      3407,
+      777,
+      10086
+    ],
+    "params": {
+      "learning_rate": 0.06,
+      "depth": 9,
+      "l2_leaf_reg": 10,
+      "random_strength": 0.4,
+      "rsm": 0.95,
+      "border_count": 254
+    },
+    "weights": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2
+    ],
+    "overall_oof_auc": 0.9518558497009391
+  },
+  "previous_scores": {
+    "original_baseline_overall_oof_auc": 0.9503796688603178,
+    "optimized_1200_iter_overall_oof_auc": 0.9505922933745137,
+    "optimized_1800_iter_single_model_oof_auc": 0.9507740464192012,
+    "param_ensemble_oof_auc": 0.9511090516631988
+  },
+  "absolute_gain": {
+    "vs_original_baseline": 0.0014761808406213,
+    "vs_1200_iter_optimized": 0.0012635563264254,
+    "vs_1800_iter_single_model": 0.0010818032817379
+  },
+  "screened_out": {
+    "sequence_features_sample_overall_oof_auc": 0.94201,
+    "extended_features_same_sample_overall_oof_auc": 0.943663,
+    "sequence_target_encoding_sample_overall_oof_auc": 0.797029,
+    "lightgbm_sample_overall_oof_auc": 0.9297939779510043,
+    "param_ensemble_overall_oof_auc": 0.9511090516631988,
+    "seed_plus_param_blend_oof_auc": 0.9518762532834282,
+    "seed_plus_param_blend_gain_vs_seed_ensemble": 0.0000204035824891
+  },
+  "robustness_validation_600_iterations": {
+    "race_groupkfold_oof_auc": 0.9165821148153597,
+    "driver_groupkfold_oof_auc": 0.9485394990115489,
+    "year_holdout_oof_auc": 0.8856596007420403
+  }
+}

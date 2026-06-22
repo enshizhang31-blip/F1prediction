@@ -1,0 +1,24 @@
+{
+  "run_name": "param_lr050_d10_l2_15",
+  "fold_scores": [
+    0.9512268760355908,
+    0.9506406299860733,
+    0.9507014481780162
+  ],
+  "mean_fold_auc": 0.9508563180665601,
+  "std_fold_auc": 0.00026319779561753703,
+  "overall_oof_auc": 0.9508484041979605,
+  "elapsed_seconds": 36928.85,
+  "folds": 3,
+  "iterations": 1800,
+  "feature_set": "extended",
+  "cv_seed": 42,
+  "catboost_overrides": {
+    "learning_rate": 0.05,
+    "depth": 10,
+    "l2_leaf_reg": 15,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  }
+}
