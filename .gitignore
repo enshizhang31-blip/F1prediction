@@ -1,0 +1,28 @@
+# Local data and Kaggle artifacts
+data/
+outputs/
+*.zip
+*.cbm
+*.docx
+*.doc
+*.pdf
+
+# Local workspaces and caches
+.agents/
+.cache/
+.kaggle/
+.git_broken_*/
+work/
+__pycache__/
+*.py[cod]
+
+# Python environment files
+.venv/
+venv/
+env/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
