@@ -1,0 +1,40 @@
+{
+  "run_name": "screen_61_extended_stats_xgb_04",
+  "model_type": "xgb",
+  "folds": 3,
+  "iterations": 1000,
+  "feature_set": "extended_stats",
+  "cv_seed": 42,
+  "model_params": {
+    "subsample": 0.9,
+    "reg_lambda": 12.0,
+    "reg_alpha": 0.1,
+    "min_child_weight": 4,
+    "max_depth": 7,
+    "learning_rate": 0.06,
+    "colsample_bytree": 0.9,
+    "tree_method": "hist",
+    "device": "cuda"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.8817470936938556,
+    0.8801437620872968,
+    0.8849344710067748
+  ],
+  "mean_fold_auc": 0.882275108929309,
+  "std_fold_auc": 0.0019911174508207997,
+  "overall_oof_auc": 0.8819568620669842,
+  "elapsed_seconds": 7.17,
+  "best_iterations": [
+    null,
+    null,
+    null
+  ],
+  "oof_prediction_mean": 0.9965950675822919,
+  "oof_prediction_std": 0.020887970640754785,
+  "prediction_mean": null,
+  "prediction_std": null
+}

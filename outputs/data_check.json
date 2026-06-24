@@ -1,0 +1,177 @@
+{
+  "status": "ok",
+  "issues": [],
+  "schema": {
+    "train": {
+      "expected_columns": [
+        "id",
+        "Driver",
+        "Race",
+        "Year",
+        "PitStop",
+        "LapNumber",
+        "Stint",
+        "Compound",
+        "TyreLife",
+        "LapTime (s)",
+        "LapTime_Delta",
+        "Cumulative_Degradation",
+        "RaceProgress",
+        "Position",
+        "Position_Change",
+        "PitNextLap"
+      ],
+      "actual_columns": [
+        "id",
+        "Driver",
+        "Compound",
+        "Race",
+        "Year",
+        "PitStop",
+        "LapNumber",
+        "Stint",
+        "TyreLife",
+        "Position",
+        "LapTime (s)",
+        "LapTime_Delta",
+        "Cumulative_Degradation",
+        "RaceProgress",
+        "Position_Change",
+        "PitNextLap"
+      ],
+      "order_matches": false
+    },
+    "test": {
+      "expected_columns": [
+        "id",
+        "Driver",
+        "Race",
+        "Year",
+        "PitStop",
+        "LapNumber",
+        "Stint",
+        "Compound",
+        "TyreLife",
+        "LapTime (s)",
+        "LapTime_Delta",
+        "Cumulative_Degradation",
+        "RaceProgress",
+        "Position",
+        "Position_Change"
+      ],
+      "actual_columns": [
+        "id",
+        "Driver",
+        "Compound",
+        "Race",
+        "Year",
+        "PitStop",
+        "LapNumber",
+        "Stint",
+        "TyreLife",
+        "Position",
+        "LapTime (s)",
+        "LapTime_Delta",
+        "Cumulative_Degradation",
+        "RaceProgress",
+        "Position_Change"
+      ],
+      "order_matches": false
+    }
+  },
+  "train_rows": 439140,
+  "test_rows": 188165,
+  "train_missing_values": 0,
+  "test_missing_values": 0,
+  "train_duplicate_rows": 0,
+  "test_duplicate_rows": 0,
+  "positive_count": 87381,
+  "positive_rate": 0.19898210137996994,
+  "categorical_coverage": {
+    "Driver": {
+      "train_unique": 887,
+      "test_unique": 801,
+      "test_only": [],
+      "train_only_count": 86,
+      "test_only_count": 0
+    },
+    "Race": {
+      "train_unique": 26,
+      "test_unique": 26,
+      "test_only": [],
+      "train_only_count": 0,
+      "test_only_count": 0
+    },
+    "Compound": {
+      "train_unique": 5,
+      "test_unique": 5,
+      "test_only": [],
+      "train_only_count": 0,
+      "test_only_count": 0
+    },
+    "Year": {
+      "train_unique": 4,
+      "test_unique": 4,
+      "test_only": [],
+      "train_only_count": 0,
+      "test_only_count": 0
+    }
+  },
+  "numeric_drift": {
+    "Year": {
+      "train_mean": 2023.5235437445917,
+      "test_mean": 2023.528440464486,
+      "standardized_mean_delta": 0.004777613026864188
+    },
+    "PitStop": {
+      "train_mean": 0.13611832217516054,
+      "test_mean": 0.1362633858581564,
+      "standardized_mean_delta": 0.000423031570704112
+    },
+    "LapNumber": {
+      "train_mean": 23.105909277223663,
+      "test_mean": 23.050184678340816,
+      "standardized_mean_delta": -0.0032859853603984528
+    },
+    "Stint": {
+      "train_mean": 1.789112811404108,
+      "test_mean": 1.7842372385937875,
+      "standardized_mean_delta": -0.005131133312474229
+    },
+    "TyreLife": {
+      "train_mean": 14.158230860317895,
+      "test_mean": 14.160624983392236,
+      "standardized_mean_delta": 0.0002442649237707732
+    },
+    "LapTime (s)": {
+      "train_mean": 90.94873459978591,
+      "test_mean": 90.98686850206754,
+      "standardized_mean_delta": 0.0019286070899681518
+    },
+    "LapTime_Delta": {
+      "train_mean": -3.770040479446941,
+      "test_mean": -3.5778024018404055,
+      "standardized_mean_delta": 0.004374439806057931
+    },
+    "Cumulative_Degradation": {
+      "train_mean": -25.721758739044297,
+      "test_mean": -25.849490548251776,
+      "standardized_mean_delta": -0.002332295094667624
+    },
+    "RaceProgress": {
+      "train_mean": 0.33766054335419765,
+      "test_mean": 0.33669473812209144,
+      "standardized_mean_delta": -0.0038132295408637206
+    },
+    "Position": {
+      "train_mean": 9.630338844104386,
+      "test_mean": 9.604538569872187,
+      "standardized_mean_delta": -0.004887554287587916
+    },
+    "Position_Change": {
+      "train_mean": 0.10154164958783075,
+      "test_mean": 0.10679988308133818,
+      "standardized_mean_delta": 0.0013123389866912525
+    }
+  }
+}

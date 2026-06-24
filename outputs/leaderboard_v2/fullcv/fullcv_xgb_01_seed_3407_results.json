@@ -1,0 +1,39 @@
+{
+  "run_name": "fullcv_xgb_01_seed_3407",
+  "model_type": "xgb",
+  "folds": 5,
+  "iterations": 2200,
+  "feature_set": "leaderboard_v2",
+  "cv_seed": 3407,
+  "model_params": {
+    "learning_rate": 0.035,
+    "max_depth": 6,
+    "min_child_weight": 8,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.05,
+    "reg_lambda": 8.0,
+    "tree_method": "hist",
+    "device": "cuda"
+  },
+  "fold_scores": [
+    0.9042142580384863,
+    0.9062143485040961,
+    0.8997947396183429,
+    0.8995379874393385,
+    0.9065926256584098
+  ],
+  "mean_fold_auc": 0.9032707918517346,
+  "std_fold_auc": 0.0030530640989290332,
+  "overall_oof_auc": 0.9031972427651959,
+  "elapsed_seconds": 37.35,
+  "best_iterations": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "prediction_mean": 0.996241984281677,
+  "prediction_std": 0.015585244890783686
+}

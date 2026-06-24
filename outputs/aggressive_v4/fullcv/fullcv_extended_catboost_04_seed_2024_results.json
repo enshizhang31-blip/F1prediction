@@ -1,0 +1,42 @@
+{
+  "run_name": "fullcv_extended_catboost_04_seed_2024",
+  "model_type": "catboost",
+  "folds": 5,
+  "iterations": 2400,
+  "feature_set": "extended",
+  "cv_seed": 2024,
+  "model_params": {
+    "learning_rate": 0.065,
+    "depth": 8,
+    "l2_leaf_reg": 7,
+    "random_strength": 0.4,
+    "border_count": 254,
+    "task_type": "GPU",
+    "devices": "0"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.9513893317712833,
+    0.951638845239422,
+    0.9505509469486285,
+    0.9506997840646255,
+    0.9504823239700302
+  ],
+  "mean_fold_auc": 0.9509522463987979,
+  "std_fold_auc": 0.00047075835812611605,
+  "overall_oof_auc": 0.9509412257180778,
+  "elapsed_seconds": 290.23,
+  "best_iterations": [
+    1646,
+    2053,
+    2393,
+    2126,
+    2398
+  ],
+  "oof_prediction_mean": 0.19909864174632233,
+  "oof_prediction_std": 0.3026223210742001,
+  "prediction_mean": 0.19819105035379814,
+  "prediction_std": 0.3009130449894121
+}

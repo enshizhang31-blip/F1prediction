@@ -1,0 +1,40 @@
+{
+  "run_name": "screen_92_stint_history_v3_xgb_01",
+  "model_type": "xgb",
+  "folds": 3,
+  "iterations": 1000,
+  "feature_set": "stint_history_v3",
+  "cv_seed": 42,
+  "model_params": {
+    "learning_rate": 0.035,
+    "max_depth": 6,
+    "min_child_weight": 8,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.05,
+    "reg_lambda": 8.0,
+    "tree_method": "hist",
+    "device": "cuda"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.8886721586600865,
+    0.8966787882689493,
+    0.8950405839046617
+  ],
+  "mean_fold_auc": 0.8934638436112325,
+  "std_fold_auc": 0.0034536079576844344,
+  "overall_oof_auc": 0.8930673787629859,
+  "elapsed_seconds": 10.74,
+  "best_iterations": [
+    null,
+    null,
+    null
+  ],
+  "oof_prediction_mean": 0.9930801458904334,
+  "oof_prediction_std": 0.030538512453422192,
+  "prediction_mean": null,
+  "prediction_std": null
+}

@@ -1,0 +1,39 @@
+{
+  "run_name": "fullcv_lgbm_01_seed_2024",
+  "model_type": "lgbm",
+  "folds": 5,
+  "iterations": 2200,
+  "feature_set": "leaderboard_v2",
+  "cv_seed": 2024,
+  "model_params": {
+    "learning_rate": 0.035,
+    "num_leaves": 96,
+    "max_depth": -1,
+    "min_child_samples": 80,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.1,
+    "reg_lambda": 8.0,
+    "device_type": "gpu"
+  },
+  "fold_scores": [
+    0.8090204941491578,
+    0.8387082265731026,
+    0.8158243538602835,
+    0.8023458524886633,
+    0.8092167568916633
+  ],
+  "mean_fold_auc": 0.8150231367925741,
+  "std_fold_auc": 0.012586379386318609,
+  "overall_oof_auc": 0.5999021657384497,
+  "elapsed_seconds": 54.5,
+  "best_iterations": [
+    146,
+    2198,
+    163,
+    314,
+    243
+  ],
+  "prediction_mean": 0.000687004752647601,
+  "prediction_std": 0.0016628649101138812
+}

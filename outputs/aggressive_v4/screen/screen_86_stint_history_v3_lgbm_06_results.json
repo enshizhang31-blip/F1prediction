@@ -1,0 +1,40 @@
+{
+  "run_name": "screen_86_stint_history_v3_lgbm_06",
+  "model_type": "lgbm",
+  "folds": 3,
+  "iterations": 1000,
+  "feature_set": "stint_history_v3",
+  "cv_seed": 42,
+  "model_params": {
+    "subsample": 0.8,
+    "reg_lambda": 12.0,
+    "reg_alpha": 0.0,
+    "num_leaves": 160,
+    "min_child_samples": 180,
+    "max_depth": 7,
+    "learning_rate": 0.025,
+    "colsample_bytree": 0.95,
+    "device_type": "gpu"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.7851282295242427,
+    0.8124639940744562,
+    0.7993419937937932
+  ],
+  "mean_fold_auc": 0.798978072464164,
+  "std_fold_auc": 0.011162745628108933,
+  "overall_oof_auc": 0.5997556870828917,
+  "elapsed_seconds": 16.18,
+  "best_iterations": [
+    138,
+    1000,
+    10
+  ],
+  "oof_prediction_mean": 0.058465714163878184,
+  "oof_prediction_std": 0.07706761458375536,
+  "prediction_mean": null,
+  "prediction_std": null
+}

@@ -1,0 +1,40 @@
+{
+  "run_name": "screen_54_extended_stats_lgbm_08",
+  "model_type": "lgbm",
+  "folds": 3,
+  "iterations": 1000,
+  "feature_set": "extended_stats",
+  "cv_seed": 42,
+  "model_params": {
+    "subsample": 0.95,
+    "reg_lambda": 16.0,
+    "reg_alpha": 0.05,
+    "num_leaves": 128,
+    "min_child_samples": 180,
+    "max_depth": 10,
+    "learning_rate": 0.06,
+    "colsample_bytree": 0.9,
+    "device_type": "gpu"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.8258187478469223,
+    0.812358695623177,
+    0.7956982552153163
+  ],
+  "mean_fold_auc": 0.8112918995618053,
+  "std_fold_auc": 0.01231975539448941,
+  "overall_oof_auc": 0.663695554459638,
+  "elapsed_seconds": 14.53,
+  "best_iterations": [
+    104,
+    1000,
+    88
+  ],
+  "oof_prediction_mean": 0.0011435721493910395,
+  "oof_prediction_std": 0.0043139258819021725,
+  "prediction_mean": null,
+  "prediction_std": null
+}

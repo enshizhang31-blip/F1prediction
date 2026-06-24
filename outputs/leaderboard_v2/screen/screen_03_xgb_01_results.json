@@ -1,0 +1,31 @@
+{
+  "run_name": "screen_03_xgb_01",
+  "model_type": "xgb",
+  "folds": 2,
+  "iterations": 20,
+  "feature_set": "leaderboard_v2",
+  "cv_seed": 42,
+  "model_params": {
+    "learning_rate": 0.035,
+    "max_depth": 6,
+    "min_child_weight": 8,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.05,
+    "reg_lambda": 8.0
+  },
+  "fold_scores": [
+    0.7971729528443752,
+    0.885175567404483
+  ],
+  "mean_fold_auc": 0.8411742601244291,
+  "std_fold_auc": 0.044001307280053914,
+  "overall_oof_auc": 0.8296626704057115,
+  "elapsed_seconds": 11.69,
+  "best_iterations": [
+    null,
+    null
+  ],
+  "prediction_mean": null,
+  "prediction_std": null
+}

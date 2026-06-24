@@ -1,0 +1,30 @@
+{
+  "run_name": "screen_01_catboost_01",
+  "model_type": "catboost",
+  "folds": 2,
+  "iterations": 20,
+  "feature_set": "leaderboard_v2",
+  "cv_seed": 42,
+  "model_params": {
+    "learning_rate": 0.06,
+    "depth": 9,
+    "l2_leaf_reg": 10,
+    "random_strength": 0.4,
+    "rsm": 0.95,
+    "border_count": 254
+  },
+  "fold_scores": [
+    0.9164894509342625,
+    0.9187870362569157
+  ],
+  "mean_fold_auc": 0.9176382435955891,
+  "std_fold_auc": 0.0011487926613266142,
+  "overall_oof_auc": 0.917262969027409,
+  "elapsed_seconds": 0.53,
+  "best_iterations": [
+    19,
+    18
+  ],
+  "prediction_mean": null,
+  "prediction_std": null
+}

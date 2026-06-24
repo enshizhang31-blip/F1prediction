@@ -1,0 +1,38 @@
+{
+  "run_name": "screen_73_stint_history_v3_catboost_04",
+  "model_type": "catboost",
+  "folds": 3,
+  "iterations": 1000,
+  "feature_set": "stint_history_v3",
+  "cv_seed": 42,
+  "model_params": {
+    "learning_rate": 0.065,
+    "depth": 8,
+    "l2_leaf_reg": 7,
+    "random_strength": 0.4,
+    "border_count": 254,
+    "task_type": "GPU",
+    "devices": "0"
+  },
+  "sample_weight_name": "none",
+  "extra_rows": 0,
+  "extra_sample_weight": null,
+  "fold_scores": [
+    0.9472528428856486,
+    0.9472619239296914,
+    0.9466474564605338
+  ],
+  "mean_fold_auc": 0.9470540744252913,
+  "std_fold_auc": 0.00028754622038650816,
+  "overall_oof_auc": 0.9470459197877106,
+  "elapsed_seconds": 76.0,
+  "best_iterations": [
+    999,
+    999,
+    984
+  ],
+  "oof_prediction_mean": 0.19882626322473568,
+  "oof_prediction_std": 0.29534012139255805,
+  "prediction_mean": null,
+  "prediction_std": null
+}

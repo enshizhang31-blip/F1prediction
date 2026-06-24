@@ -1,0 +1,32 @@
+{
+  "run_name": "screen_02_lgbm_01",
+  "model_type": "lgbm",
+  "folds": 2,
+  "iterations": 20,
+  "feature_set": "leaderboard_v2",
+  "cv_seed": 42,
+  "model_params": {
+    "learning_rate": 0.035,
+    "num_leaves": 96,
+    "max_depth": -1,
+    "min_child_samples": 80,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.1,
+    "reg_lambda": 8.0
+  },
+  "fold_scores": [
+    0.7641611024107702,
+    0.7322241012000048
+  ],
+  "mean_fold_auc": 0.7481926018053875,
+  "std_fold_auc": 0.015968500605382685,
+  "overall_oof_auc": 0.7417762972164192,
+  "elapsed_seconds": 0.19,
+  "best_iterations": [
+    17,
+    19
+  ],
+  "prediction_mean": null,
+  "prediction_std": null
+}
